@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>4RnH · Today (vr-today-root3)</title>
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+  <div id="app">
+    <!-- 17 x 12 grid frame -->
+    <div class="grid">
+      <!-- Generate rows 1..12 x cols A..Q; here we render empty cells for the frame -->
+      <!-- Row 1 to 11 (placeholders) -->
+      <!-- We don't output 17*11 individual nodes for brevity/perf; we use background grid -->
+      <!-- Row 12 (menu row) actual overlay elements spanning B–E, F–H, I–K, L–N, O–Q -->
+      <div class="menu-row">
+        <button id="menu-1" class="menu" data-span="B-E"></button>
+        <button id="menu-2" class="menu" data-span="F-H"></button>
+        <button id="menu-3" class="menu" data-span="I-K"></button>
+        <button id="menu-4" class="menu" data-span="L-N"></button>
+        <button id="menu-5" class="menu" data-span="O-Q"></button>
+      </div>
+    </div>
+  </div>
+  <script src="js/menu-config.js"></script>
+  <script src="js/apply-menu-patch.js"></script>
+</body>
+</html>
